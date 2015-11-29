@@ -1,6 +1,6 @@
 Welcome to the ArmCopro wiki!
 
-This project was inspired by the launch of the Raspberry Pi Zero and the 25th anniversary of ARM.
+This project was inspired by the launch of the [Raspberry Pi Zero](https://www.raspberrypi.org/products/pi-zero/) and the 25th anniversary of ARM.
 
 Lets make the the most powerful Co-processor ever, and also the cheapest Co-processor ever.
 
