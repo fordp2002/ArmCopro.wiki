@@ -1,7 +1,9 @@
 More text coming soon, in the mean time:
 # Tool Chain
 http://gnuarmeclipse.github.io/toolchain/install/
+
 https://launchpad.net/gcc-arm-embedded
+
 (Only needed For Windows)
 http://www.emb4fun.de/archive/gabmt/
 
