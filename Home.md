@@ -1,0 +1,11 @@
+Welcome to the ArmCopro wiki!
+
+This project was inspired by the launch of the Raspberry Pi Zero and the 25th anniversary of ARM.
+
+Lets make the the most powerful Co-processor ever, and also the cheapest Co-processor ever.
+
+There is a Forum thread for this project [here](http://stardot.org.uk/forums/viewtopic.php?p=125963&sid=f9e77aa8199bc1ab12438afebfa8947a#p125963).
+
+The initial check-in was based on [this](https://microeletroniki.wordpress.com/2012/09/26/raspberry-pi-bare-metal-programming-spi-interface/).
+
+I have done much research in to bare metal programming on the Raspberry Pi and a page of notes will soon be on a page  of this Wiki here.
