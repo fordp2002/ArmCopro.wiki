@@ -11,3 +11,5 @@ There is a Forum thread for this project [here](http://stardot.org.uk/forums/vie
 The initial check-in was based on [this](https://microeletroniki.wordpress.com/2012/09/26/raspberry-pi-bare-metal-programming-spi-interface/).
 
 I have done much research in to bare metal programming on the Raspberry Pi and a page of notes will soon be on a page  of this Wiki [here](https://github.com/fordp2002/ArmCopro/wiki/Raspberry-Pi-Bare-Metal).
+
+Once you have tools to build code for the Pi then you need to load it and debug it see [this](https://github.com/fordp2002/ArmCopro/wiki/Debugging-on-the-Raspberry-Pi) page.
