@@ -2,7 +2,7 @@ Welcome to the ArmCopro Wiki!
 
 This project was inspired by the launch of the [Raspberry Pi Zero](https://www.raspberrypi.org/products/pi-zero/) and the 25th anniversary of ARM.
 
-The [first](http://beebwiki.mdfs.net/ARM_Evaluation_System) ever ARM was tested a Coprocessor on an Acorn machine.
+The [first](http://beebwiki.mdfs.net/ARM_Evaluation_System) ever ARM was tested as Coprocessor on an Acorn machine.
 
 Lets make the the most powerful Co-processor ever, and also the cheapest Co-processor ever.
 
