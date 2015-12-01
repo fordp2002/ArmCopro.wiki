@@ -9,3 +9,8 @@ A great way to debug an are is using JTAG or Serial Wire Debug. The Raspberry Pi
 There is a simpler alternative and that is [GDB remote debugging](https://en.wikipedia.org/wiki/Gdbserver) using a serial lead. We need a program running again on SD card called a GDB stub which is a [small program running](https://github.com/jamieiles/rpi-gdb/) on the Pi. We then connect to the two serial pins (and ground) using a 3.3V logic level serial interface. An USB to FTDI serial lead is an easy way to do this.
 
 We can then send our code (elf file) to the Pi and run and debug it, without the need to touch the SD Card or the Pi.
+
+[GDB](https://en.wikipedia.org/wiki/GNU_Debugger) is a command line debugger and yes you can get real work done with that. We tend to have very large screens these days and the command line does not make great use of that real estate. 
+
+Over the years move visual ways to debug were created. The biggest open source IDE in the world is [Eclipse](https://eclipse.org/). It started a debugger for applications written in Java but has grown in all directions. It is a cross platform application written in Java. In the past it was very slow and poor for writing C and C++ programs. It is now very mature and capable. I will warn you however it has quite a quirky user interface and and steep learning curve but it is a very capable IDE.
+
