@@ -1,4 +1,4 @@
-The Raspberry Pi is a great little computer but getting anything done by continually removing the SD Card and putting a binary on it and putting it in back in the Pi and hoping it is going to work, you will get nowhere quick. I know this as this was my first few hours of getting a tool chain that worked and all the right files on the SD Card to make it do something was frustrating.
+The Raspberry Pi is a great little computer but getting anything done by continually updating an SD in a host PC (Crash and Burn) will get nowhere quick. I know this as this was my first few hours of getting a tool chain that worked and all the right files on the SD Card to make it do something was frustrating.
 
 Well I have gone through all that and of course there is a better way.
 
