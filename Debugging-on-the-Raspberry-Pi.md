@@ -13,3 +13,5 @@ We can then send our code (elf file) to the Pi and run and debug it, without the
 [GDB](https://en.wikipedia.org/wiki/GNU_Debugger) is a command line debugger and yes you can get real work done with that. We tend to have very large screens these days and the command line does not make great use of that real estate. 
 
 Over the years more visual ways to debug were created. The biggest open source IDE in the world is [Eclipse](https://eclipse.org/). It started as debugger for applications written in Java but has grown in all directions. It is a cross platform application written in Java. In the past it was very slow and poor for writing C and C++ programs. It is now very mature and capable. I will warn you however it has quite a quirky user interface and and steep learning curve but it is a very capable IDE.
+
+The [GNU ARM Eclipse](http://gnuarmeclipse.github.io/) project provide some great plug-ins they are more focused on Micro-controllers but with a few tweaks to the options can be made to make code for the Raspberry Pi.
