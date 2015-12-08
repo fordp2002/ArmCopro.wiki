@@ -6,21 +6,21 @@ Some source links:
 {| class="wikitable"
 |+Connections Classic 20 Pin ARM Connector
 |-
-|JTAG 20 pin||JTAG signal||GPIO pin||ALT Mode||Pi Pin
+|JTAG 20 pin||JTAG signal||GPIO pin||ALT Mode||Pi Pin||Colour
 |-
-|4||GND||N/A||N/A||9
+|4||GND||N/A||N/A||9||Black
 |-
-|1||VREF||N/A||N/A||1
+|1||VREF||N/A||N/A||1||Brown
 |-
-|3||nTRST||GPIO22||ALT4||15
+|3||nTRST||GPIO22||ALT4||15||Red
 |-
-|5||TDI||GPIO4||ALT5||7
+|5||TDI||GPIO4||ALT5||7||Orange
 |-
-|7||TMS||GPIO27||ALT4||13
+|7||TMS||GPIO27||ALT4||13||Yellow
 |-
-|9||TCK||GPIO25||ALT4||22
+|9||TCK||GPIO25||ALT4||22||Green
 |-
-|11||RTCK||GPIO23||ALT4||16
+|11||RTCK||GPIO23||ALT4||16||Blue
 |-
 |13||TDO||GPIO24||ALT4||18
 |}
