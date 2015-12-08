@@ -19,7 +19,7 @@ Some source links:
 |-
 |9||TCK||GPIO25||ALT4||22
 |-
-|11||RTCK||GPIO25||ALT4||16
+|11||RTCK||GPIO23||ALT4||16
 |-
 |13||TDO||GPIO24||ALT4||18
 |}
