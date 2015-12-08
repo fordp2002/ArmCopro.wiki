@@ -3,23 +3,23 @@ Some source links:
 * [OpenOCD](http://gnuarmeclipse.github.io/openocd/)
 * [USB Blaster](https://hackingbtbusinesshub.wordpress.com/2011/09/12/usb-blaster-plug-connection/)
 {| class="wikitable"
-|+Connections
+|+Connections Classic 20 Pin ARM Connector
 |-
-|Pi Name||Pin||Direction||Pin||DE1 Name||HDL Name||Colour
+|JTAG 20 pin||JTAG signal||GPIO pin||ALT Mode||Pi Pin
 |-
-|Ground||25||Ground||12||GND||Non||Black
+|4||GND||N/A||N/A||9
 |-
-|CE0||24||Pi to Tube||01|||GPIO_1(0)||p_spi_ssel||Brown
+|1||VREF||N/A||N/A]1
 |-
-|CLK||23||Pi to Tube||02||GPIO_1(1)||p_spi_sck||Red
+|3||nTRST||GPIO22||ALT4||15
 |-
-|MOSI||19||Pi to Tube||03||GPIO_1(2)||p_spi_mosi||Orange
+|5||TDI||GPIO4||ALT5||7
 |-
-|MISO||21||Tube to Pi||04||GPIO_1(3)||p_spi_miso||Yellow
+|7||TMS||GPIO27||ALT4||13
 |-
-|GPIO23||16||Tube to Pi||05||GPIO_1(4)||p_irq_b||Green
+|9||TCK||GPIO25||ALT4||22
 |-
-|GPIO24||18||Tube to Pi||06||GPIO_1(5)||p_nmi_b||Blue
+|11||RTCK||GPIO25||ALT4||16
 |-
-|GPIO25||22||Tube to Pi||07||GPIO_1(6)||p_rst_b||Purple
+|13||TDO||GPIO24||ALT4||18
 |}
