@@ -22,7 +22,7 @@ Some source links:
 |-
 |11||RTCK||GPIO23||ALT4||16||Blue
 |-
-|13||TDO||GPIO24||ALT4||18
+|13||TDO||GPIO24||ALT4||18||Purple
 |}
 
 Note the USB Blaster has no Reset Signal or RTCK this should not be a problem hopefully.
@@ -30,18 +30,17 @@ Note the USB Blaster has no Reset Signal or RTCK this should not be a problem ho
 {| class="wikitable"
 |+Altera USB Blaster
 |-
-|JTAG 10 pin||JTAG signal||GPIO pin||ALT Mode||Pi Pin
+|JTAG 10 pin||JTAG signal||GPIO pin||ALT Mode||Pi Pin||Colour
 |-
-|2||GND||N/A||N/A||9
+|2||GND||N/A||N/A||9||Black
 |-
-|4||VREF||N/A||N/A||1
+|4||VREF||N/A||N/A||1||Brown
 |-
-|9||TDI||GPIO4||ALT5||7
+|9||TDI||GPIO4||ALT5||7||Red
 |-
-|5||TMS||GPIO27||ALT4||13
+|5||TMS||GPIO27||ALT4||13||Orange
 |-
-|1||TCK||GPIO25||ALT4||22
+|1||TCK||GPIO25||ALT4||22||Yellow
 |-
-|3||TDO||GPIO24||ALT4||18
+|3||TDO||GPIO24||ALT4||18||Green
 |}
-
