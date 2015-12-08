@@ -1,5 +1,6 @@
 Some source links:
-*[http://sysprogs.com/VisualKernel/tutorials/raspberry/jtagsetup/ GitHub Guide and Code]
+*[http://sysprogs.com/VisualKernel/tutorials/raspberry/jtagsetup/ Pi Guide to JTAG (Not Bare Metal)]
+*[https://github.com/dwelch67/raspberrypi/tree/master/armjtag Bare Metal Boot to JTAG]
 *[http://gnuarmeclipse.github.io/openocd/ OpenOCD]
 *[https://hackingbtbusinesshub.wordpress.com/2011/09/12/usb-blaster-plug-connection/ USB Blaster]
 
