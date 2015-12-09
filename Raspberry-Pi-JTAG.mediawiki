@@ -4,7 +4,7 @@ Some source links:
 *[http://gnuarmeclipse.github.io/openocd/ OpenOCD]
 *[https://hackingbtbusinesshub.wordpress.com/2011/09/12/usb-blaster-plug-connection/ USB Blaster]
 
-Note the colour is a suggestion when using rainbow cable:
+Note the colour is a suggestion when using a rainbow ribbon cable:
 
 {| class="wikitable"
 |+Connections Classic 20 Pin ARM Connector
