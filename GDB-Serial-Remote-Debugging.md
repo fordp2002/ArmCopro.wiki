@@ -1,0 +1,3 @@
+There is a another alternative and that is GDB remote debugging using a serial lead. We need a program running again on SD card called a GDB stub which is a small program running on the Pi. We then connect to the two serial pins (and ground) using a 3.3V logic level serial interface. An USB to FTDI serial lead is an easy way to do this.
+
+We can then send our code (elf file) to the Pi and run and debug it, without the need to touch the SD Card or the Pi.
