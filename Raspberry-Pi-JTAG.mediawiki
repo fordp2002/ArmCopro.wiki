@@ -49,7 +49,7 @@ Note the USB Blaster has no Reset Signal or RTCK this should not be a problem ho
 |}
 
 {| class="wikitable"
-|+Connections Signalzer ST Port A 16 Pin Connector
+|+Connections Signalyzer ST ST Port A 16 Pin Connector
 |-
 |PORT A 16 pin||JTAG signal||GPIO pin||ALT Mode||Pi Pin||Colour
 |-
