@@ -47,3 +47,25 @@ Note the USB Blaster has no Reset Signal or RTCK this should not be a problem ho
 |-
 |3||TDO||GPIO24||ALT4||18||Green
 |}
+
+{| class="wikitable"
+|+Connections Signalzer ST Port A 16 Pin Connector
+|-
+|PORT A 16 pin||JTAG signal||GPIO pin||ALT Mode||Pi Pin||Colour
+|-
+|6||GND||N/A||N/A||9||Black
+|-
+|8||VREF||N/A||N/A||1||Brown
+|-
+|9||nTRST||GPIO22||ALT4||15||Red
+|-
+|3||TDI||GPIO4||ALT5||7||Orange
+|-
+|7||TMS||GPIO27||ALT4||13||Yellow
+|-
+|1||TCK||GPIO25||ALT4||22||Green
+|-
+|NC||RTCK||GPIO23||ALT4||16||Blue
+|-
+|5||TDO||GPIO24||ALT4||18||Purple
+|}
