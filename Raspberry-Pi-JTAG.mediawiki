@@ -69,3 +69,27 @@ Note the USB Blaster has no Reset Signal or RTCK this should not be a problem ho
 |-
 |5||TDO||GPIO24||ALT4||18||Purple
 |}
+
+{| class="wikitable"
+|+Connections FTDI FT2232HQ-MINI-MODULE
+|-
+|CN2 2x13 Pin||JTAG signal||GPIO pin||ALT Mode||Pi Pin||Colour
+|-
+|TBA||GND||GND||N/A||N/A||9||Black
+|-
+|TBA||VCCIO||VREF||N/A||N/A||1||Brown
+|-
+|NC||NC||nTRST||GPIO22||ALT4||15||Red
+|-
+|5||AD1||TDI||GPIO4||ALT5||7||Orange
+|-
+|7||AD3||TMS||GPIO27||ALT4||13||Yellow
+|-
+|9||AD0||TCK||GPIO25||ALT4||22||Green
+|-
+|11||AD7||RTCK||GPIO23||ALT4||16||Blue
+|-
+|13||AD2||DO||GPIO24||ALT4||18||Purple
+|-
+||TBA||AD6||TBA||NC||N/A||N/A||Grey
+|}
