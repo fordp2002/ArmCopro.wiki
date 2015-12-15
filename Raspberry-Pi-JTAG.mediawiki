@@ -91,5 +91,5 @@ Note the USB Blaster has no Reset Signal or RTCK this should not be a problem ho
 |-
 |9||AD2||DO||GPIO24||ALT4||18||Purple
 |-
-||TBA||AD6||TBA||NC||N/A||N/A||Grey
+||16||AD6||TBA||NC||N/A||N/A||Grey
 |}
