@@ -72,6 +72,7 @@ Note the USB Blaster has no Reset Signal or RTCK this should not be a problem ho
 *[http://uk.farnell.com/	1697465 Farnell Page]
 *[http://techwithdave.davevw.com/2013/07/openocd-ft2232h-based-jtag-adapters.html Source]
 *[http://techwithdave.davevw.com/2013/07/getting-started-with-openocd.html Configuration]
+*openocd -f /interface/ftdi/minimodule.cfg -f/board/raspi.cfg
 {| class="wikitable"
 |+Connections FTDI FT2232HQ-MINI-MODULE
 |-
