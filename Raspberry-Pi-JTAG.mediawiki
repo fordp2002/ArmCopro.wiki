@@ -3,6 +3,8 @@ Some source links:
 *[https://github.com/dwelch67/raspberrypi/tree/master/armjtag Bare Metal Boot to JTAG]
 *[http://gnuarmeclipse.github.io/openocd/ OpenOCD]
 *[https://hackingbtbusinesshub.wordpress.com/2011/09/12/usb-blaster-plug-connection/ USB Blaster]
+*[http://sysprogs.com/VisualKernel/tutorials/raspberry/jtagsetup/ Sysprogs Post]
+*[https://www.olimex.com/forum/index.php?topic=3318.0 Olimex Post]
 
 Note the colour is a suggestion when using a rainbow ribbon cable:
 
