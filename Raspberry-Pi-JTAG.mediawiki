@@ -105,11 +105,11 @@ Note the USB Blaster has no Reset Signal or RTCK this should not be a problem ho
 |-
 |9||GND||GND||N/A||N/A||9||Black
 |-
-|10||AD1||TDI||GPIO4||ALT5||7||Brown
+|19||GPIO10||TDI||GPIO4||ALT5||7||Brown
 |-
-|25||AD3||TMS||GPIO27||ALT4||13||Red
+|22||GPIO25||TMS||GPIO27||ALT4||13||Red
 |-
-|11||AD0||TCK||GPIO25||ALT4||22||Orange
+|23||GPIO11||TCK||GPIO25||ALT4||22||Orange
 |-
-|9||AD2||TDO||GPIO24||ALT4||18||Yellow
+|21||GPIO9||TDO||GPIO24||ALT4||18||Yellow
 |}
