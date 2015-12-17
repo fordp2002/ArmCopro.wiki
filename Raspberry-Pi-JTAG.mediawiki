@@ -101,7 +101,7 @@ Note the USB Blaster has no Reset Signal or RTCK this should not be a problem ho
 {| class="wikitable"
 |+Connections Minimal Pi to Pi
 |-
-|Jtag Unit||FTDI Name||JTAG signal||GPIO pin||ALT Mode||Pi Pin||Colour
+|Jtag Pi||FTDI Name||JTAG signal||GPIO pin||ALT Mode||Pi Pin||Colour
 |-
 |9||GND||GND||N/A||N/A||9||Black
 |-
